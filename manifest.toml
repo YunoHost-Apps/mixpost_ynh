@@ -7,7 +7,7 @@ name = "Mixpost"
 description.en = "Schedule, publish, and manage your social media content on your server"
 description.fr = "Planifiez, publiez et gérez le contenu de vos médias sociaux sur votre serveur"
 
-version = "2.1.1~ynh1"
+version = "3.0.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/inovector/MixpostApp/archive/refs/tags/v2.1.1.tar.gz"
-    sha256 = "2ff44214c2aef1b11d8bd95b3e9024382f17ffd1d66016b76c2cd4480993abf3"
+    url = "https://github.com/inovector/MixpostApp/archive/refs/tags/v3.0.1.tar.gz"
+    sha256 = "5d4b8c2b03547cf04e81cc9efd1d7dfb86f936a53c40c91935288f6a037ee21a"
 
     autoupdate.strategy = "latest_github_tag"
 
